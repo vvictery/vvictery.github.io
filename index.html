@@ -5,7 +5,40 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Vincent Victery</title>
     <style>
-      
+      .portfolio-grid {
+    
+    column-count: 5;
+    column-gap: 15px;
+    padding: 20px;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.portfolio-item {
+    
+    break-inside: break-inside-avoid; 
+    margin-bottom: 15px;
+}
+
+.portfolio-item img {
+    width: 100%;
+    height: auto; 
+    display: block;
+    border-radius: 8px;
+    transition: transform 0.3s ease;
+    cursor: pointer;
+}
+
+.portfolio-item img:hover {
+    transform: scale(1.02);
+}
+
+@media (max-width: 1024px) {
+    .portfolio-grid { column-count: 3; }
+}
+@media (max-width: 600px) {
+    .portfolio-grid { column-count: 2; }
+}
     </style>
   </head>
   <body>
