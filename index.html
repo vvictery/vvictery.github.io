@@ -5,20 +5,87 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Vincent Victery</title>
     <style>
-      
-    </style>
+    body {
+      background-color: #f4f4f4;
+      font-family: 'Courier New', Courier, monospace;
+      margin: 20px;
+    }
+
+    .portfolio-grid {
+      column-count: 4; 
+      column-gap: 20px;
+    }
+
+    .portfolio-photo {
+      background-color: white;
+      margin-bottom: 20px;
+      padding: 15px 15px 40px 15px; 
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      break-inside: avoid;
+      display-inline-block;
+      width: calc(100% - 20px); 
+      text-align: center;
+    }
+
+    .portfolio-photo img {
+      width: 100%;
+      height: auto; 
+      display: block;
+    }
+
+    .caption {
+      margin-top: 15px;
+      font-size: 1.1rem;
+      color: #333;
+    }
+
+    
+    @media (max-width: 1200px) { .portfolio-grid { column-count: 3; } }
+    @media (max-width: 800px) { .portfolio-grid { column-count: 2; } }
+    @media (max-width: 500px) { .portfolio-grid { column-count: 1; } }
+  </style>
   </head>
   <body>
     <div class="portfolio-grid">
-      <div class="portfolio-photo"><img src="DSCF6543.JPG" alt="Red BMW"></div>
-      <div class="portfolio-photo"><img src="46190034.jpg" alt="STL Building"></div>
-      <div class="portfolio-photo"><img src="00740022.jpg" alt="Planter"></div>
-      <div class="portfolio-photo"><img src="46190014.jpg" alt="title"></div>
-      <div class="portfolio-photo"><img src="00270003.jpg" alt="title"></div>
-      <div class="portfolio-photo"><img src="46190016.jpg" alt="title"></div>
-      <div class="portfolio-photo"><img src="46200002.jpg" alt="title"></div>
-      <div class="portfolio-photo"><img src="46510035.jpg" alt="title"></div>
-      <div class="portfolio-photo"><img src="75470013.jpg" alt="title"></div>
-      <div class="portfolio-photo"><img src="75500010.jpg" alt="title"></div>
+      <div class="portfolio-photo">
+        <img src="DSCF6543.JPG" alt="Red BMW">
+        <div class="caption">Red BMW</div>
+      </div>
+      <div class="portfolio-photo">
+        <img src="46190034.jpg" alt="STL Building">
+        <div class="caption">Red BMW</div>
+      </div>
+      <div class="portfolio-photo">
+        <img src="00740022.jpg" alt="Planter">
+        <div class="caption">Red BMW</div>
+      </div>
+      <div class="portfolio-photo">
+        <img src="46190014.jpg" alt="title">
+        <div class="caption">Red BMW</div>
+      </div>
+      <div class="portfolio-photo">
+        <img src="00270003.jpg" alt="title">
+        <div class="caption">Red BMW</div>
+      </div>
+      <div class="portfolio-photo">
+        <img src="46190016.jpg" alt="title">
+        <div class="caption">Red BMW</div>
+      </div>
+      <div class="portfolio-photo">
+        <img src="46200002.jpg" alt="title">
+        <div class="caption">Red BMW</div>
+      </div>
+      <div class="portfolio-photo">
+        <img src="46510035.jpg" alt="title">
+        <div class="caption">Red BMW</div>
+      </div>
+      <div class="portfolio-photo">
+        <img src="75470013.jpg" alt="title">
+        <div class="caption">Red BMW</div>
+      </div>
+      <div class="portfolio-photo">
+        <img src="75500010.jpg" alt="title">
+        <div class="caption">Red BMW</div>
+      </div>
   </body>
 </html>
