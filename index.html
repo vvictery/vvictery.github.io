@@ -8,22 +8,22 @@
     body {
       background-color: #f4f4f4;
       font-family: 'Courier New', Courier, monospace;
-      margin: 20px;
+      margin: 1.25rem; 
     }
 
     .portfolio-grid {
       column-count: 4; 
-      column-gap: 20px;
+      column-gap: 1.25rem;
     }
 
     .portfolio-photo {
       background-color: white;
-      margin-bottom: 20px;
-      padding: 15px 15px 40px 15px; 
+      margin-bottom: 1.25rem;
+      padding: clamp(15px, 2vw, 40px); 
       box-shadow: 0 4px 8px rgba(0,0,0,0.1);
       break-inside: avoid;
-      display-inline-block;
-      width: calc(100% - 20px); 
+      display: block; 
+      width: auto; 
       text-align: center;
     }
 
@@ -34,14 +34,12 @@
     }
 
     .caption {
-      margin-top: 15px;
+      margin-top: 1rem;
       color: #333;
-      
       font-size: clamp(1rem, 2.5vw, 1.8rem); 
       font-weight: bold;
     }
 
-    
     @media (max-width: 1200px) { .portfolio-grid { column-count: 3; } }
     @media (max-width: 800px) { .portfolio-grid { column-count: 2; } }
     @media (max-width: 500px) { .portfolio-grid { column-count: 1; } }
