@@ -46,12 +46,28 @@
       font-weight: bold;
     }
 
+    .copyright-box {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background-color: white;
+      padding: 10px 20px;
+      border: 1px solid #ccc;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      font-size: 0.9rem;
+      z-index: 1000;
+      text-align: center;
+    }
+
     @media (max-width: 1200px) { .portfolio-grid { column-count: 3; } }
     @media (max-width: 800px) { .portfolio-grid { column-count: 2; } }
     @media (max-width: 500px) { .portfolio-grid { column-count: 1; } }
   </style>
   </head>
   <body>
+      <div class="copyright-box">
+        <a href="https://www.copyright.gov/engage/photographers/">©</a> Vincent Victery
+      </div>
     <div class="portfolio-grid">
       <div class="portfolio-photo">
         <a href="more.html">  
